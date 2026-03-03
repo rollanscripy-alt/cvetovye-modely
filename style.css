@@ -1,0 +1,101 @@
+.box2{
+
+    width: 300px;  
+    height: 300px; 
+    padding: 20px;
+    border: 2px solid #fff;
+    background-color: green;
+    margin: 20px auto;
+}   
+
+
+ .parent-box {
+        font-size: 20px; 
+        border: 2px dashed #666;
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    /* для дочернего элемента, используе em */
+    .parent-box h2 {
+        /* 1.5   */
+        font-size: 1.5em; 
+        margin-top: 0;
+    }
+
+    .parent-box p {
+        /* 0.9 * */
+        font-size: 0.9em; 
+    }
+
+    .parent-box .small-note {
+        /* 0.7  */
+        font-size: 0.7em;
+        color: #777;
+    }
+
+
+
+   
+.main-container{
+    padding: 2rem;
+    border: 1px solid #666;
+}
+
+.main-title{
+    font-size: 2rem;
+    margin-bottom: 1,5 rem;
+}
+
+.describe{
+font-size: 1rem;
+line-height: 1,5rem;
+
+}
+
+main-text{
+    font-size: 875rem;
+    color: #777;
+}
+
+
+.box1{
+width: 50%;
+height: 50%;
+background-color: aqua;
+
+}
+
+
+
+.box{
+width: 200px;
+height: 200px;
+
+background-color: goldenrod;
+}
+
+ .card {
+ padding: 20px;
+ border-radius: 8px;
+ text-align: center;
+ font-weight: bold;
+        }
+.hex-block {            
+
+    background-color: #CD5C5C; /* Темно-синий фон */         
+    color: #ecf0f1;           /* Светло-серый текст */
+        }
+
+  .rgb-block {
+  background-color: rgb(231, 76, 60); /* Красный фон */
+  color: rgb(255, 255, 255);         /* Белый текст */
+        }
+
+ 
+ .rgba-block {
+            
+  background-color: rgba(46, 204, 113, 0.5); 
+ color: rgba(0, 0, 0, 0.8); /* Почти черный текст с легкой прозрачностью */
+ border: 2px solid #27ae60;
+        }
